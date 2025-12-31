@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Page</title>
+	<link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+
+<h1>User Registration</h1>
+
+<form action="./pages/thankYou.html" method="post" enctype="multipart/form-data">
+
+    <label>First Name *</label><br>
+    <input type="text" name="firstname" required><br><br>
+
+    <label>Last Name *</label><br>
+    <input type="text" name="lastname" required><br><br>
+
+    <label>Email *</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Password</label><br>
+    <input type="password" name="password"><br><br>
+
+    <label>Repeat Password</label><br>
+    <input type="password" name="repassword"><br><br>
+
+    <label>Birth Date</label><br>
+    <input type="date" name="birthdate"><br><br>
+
+    <label>User Picture</label><br>
+    <input type="file" name="picture"><br><br>
+
+    <fieldset>
+        <legend>Gender</legend>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+    </fieldset>
+    <br>
+
+    <label>Faculty</label><br>
+    <select name="faculty">
+        <option value="">-- Select Faculty --</option>
+        <option value="engineering">Engineering</option>
+        <option value="science">Science</option>
+        <option value="arts">Arts</option>
+        <option value="commerce">Commerce</option>
+    </select>
+    <br><br>
+
+    <fieldset>
+        <legend>Interests</legend>
+        <input type="checkbox" name="interests" value="programming"> Programming<br>
+        <input type="checkbox" name="interests" value="reading"> Reading<br>
+        <input type="checkbox" name="interests" value="swimming"> Swimming<br>
+        <input type="checkbox" name="interests" value="sports"> Sports
+    </fieldset>
+    <br>
+
+    <label>About You</label><br>
+    <textarea name="about" rows="5" cols="40"></textarea>
+    <br><br>
+
+    <input type="checkbox" required>
+    I agree to terms and conditions
+    <br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>

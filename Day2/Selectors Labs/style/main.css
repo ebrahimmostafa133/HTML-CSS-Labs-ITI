@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+p {
+    color: red;
+}
+
+/* p, div {
+    
+} */
+
+div#myDiv > p.mainClass {
+    background-color: lightblue;
+}
+
+div p {
+    background-color: lightyellow;
+}
+
+input[type="text"].myClass {
+    border: 2px solid green;
+}
+
+div + span {
+    font-style: italic;
+}
+
+p.myClass {
+    text-decoration: underline;
+}
+
+div#myDiv {
+    border: 1px solid black;
+    padding: 10px;
+}

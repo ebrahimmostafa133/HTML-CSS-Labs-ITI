@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>D02</title>
+    <link rel="stylesheet" href="./style/main.css">
+    <style>
+        p, div, span {
+            font-family: "Lucida Calligraphy";
+        }
+        
+        div > h1 {
+            text-align: center;
+        }
+        
+        .none-bullet-list {
+            list-style-type: none;
+        }
+        
+        span#linksbar li > a {
+            color: red;
+            background-color: pink;
+            text-decoration: none;
+        }
+        
+        span#linksbar li > a:hover {
+            color: pink;
+            background-color: red;
+        }
+        
+        span#content > h2 + p {
+            font-weight: bold;
+            font-size: 12px;
+        }
+        
+        div#loginform {
+            border: 2px dashed rgb(20,70,60);
+        }
+        
+        input[type="text"] {
+            background-color: yellow;
+        }
+        
+        input[type="text"]:focus {
+            background-color: white;
+        }
+        
+        .tabled-bordered {
+            display: table-cell;
+            padding: 5px;
+            border: 1px solid black;
+        }
+        
+        span p::after {
+            content: "Read this";
+            color: yellow;
+        }
+        
+        p#aboutus {
+            color: red !important;
+        }
+        
+        span#content > p#aboutus {
+            color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div id="header" style="width: 100%; height: 60px; background-color: red;">
+        <h1>User Registration</h1>
+    </div>
+    
+    <span id="linksbar" style="width: 25%; background-color: gray; float: left;">
+        <ul class="none-bullet-list">
+            <li><a href="#">Link 1</a></li>
+            <li><a href="#">Link 2</a></li>
+            <li><a href="#">Link 3</a></li>
+        </ul>
+    </span>
+    
+    <span id="content" style="width: 75%; height: 70%; background-color: pink; float: left;">
+        <h2>Content Title</h2>
+        <p>This is paragraph after h2.</p>
+        
+        <div id="loginform">
+            <h3>Login</h3>
+            <input type="text" placeholder="Username">
+            <input type="password" placeholder="Password">
+        </div>
+        
+        <div id="titles">
+            <p class="tabled-bordered">Title 1</p>
+            <p class="tabled-bordered">Title 2</p>
+            <p class="tabled-bordered">Title 3</p>
+        </div>
+        
+        <div id="titles2">
+            <span class="tabled-bordered">Span 1</span>
+            <span class="tabled-bordered">Span 2</span>
+            <span class="tabled-bordered">Span 3</span>
+        </div>
+        
+        <span>
+            <p>Paragraph inside span.</p>
+        </span>
+        
+        <p id="aboutus">About Us paragraph.</p>
+        
+        <span id="content">
+            <p id="aboutus">About Us in span.</p>
+        </span>
+    </span>
+    
+    <br style="clear: both;">
+    
+    <h2 class="myClass">CSS</h2>
+    <p id="myP">Diam labore sadipscing amet nonumy amet sea aliquyam invidunt at, no invidunt elitr at ut takimata erat tempor ipsum eos..</p>
+    <div id="container">
+        <p>this is p</p>
+        <p class="myClass">this is p2</p>
+        <p>this is p3</p>
+        <p>this is p4</p>
+    </div>
+    <p>this is sep</p>
+    <span>this is span after div</span>
+    <span>this is span after div</span>
+    <ul>
+        <li>Coffee</li>
+        <li class="myClass mainClass">Tea</li>
+        <li>Water</li>
+    </ul>
+    <div id="mydiv">
+        <p class="mainClass">this is p inside div</p>
+        <div>
+            <p class="mainClass">this is p inside div inside div</p>
+            <p>this is p inside div inside div</p>
+            <p>this is p inside div inside div</p>
+        </div>
+    </div>
+    <form>
+        <input type="text" class="myClass" name="fname">
+        <input type="text" name="age">
+        <input type="password" name="age">
+    </form>
+</body>
+</html>
